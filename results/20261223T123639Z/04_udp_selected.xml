@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Wed Dec 23 14:39:42 2026 as: /usr/lib/nmap/nmap -n -e eth0 -&#45;reason -sU -sV -&#45;version-light -p 53,69,111,123,137,138,161,500,514,520,631,1434,1900,2049,5353 -T3 -&#45;max-rate 30 -&#45;max-retries 1 -&#45;host-timeout 8m -oA results/20261223T123639Z/04_udp_selected 192.168.173.129 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -n -e eth0 -&#45;reason -sU -sV -&#45;version-light -p 53,69,111,123,137,138,161,500,514,520,631,1434,1900,2049,5353 -T3 -&#45;max-rate 30 -&#45;max-retries 1 -&#45;host-timeout 8m -oA results/20261223T123639Z/04_udp_selected 192.168.173.129" start="1798029582" startstr="Wed Dec 23 14:39:42 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="udp" protocol="udp" numservices="15" services="53,69,111,123,137-138,161,500,514,520,631,1434,1900,2049,5353"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.173.129" addrtype="ipv4"/>
+<address addr="REDACTED-MAC" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1798029582" endtime="1798029609"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.173.129" addrtype="ipv4"/>
+<address addr="REDACTED-MAC" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="udp" portid="53"><state state="open" reason="udp-response" reason_ttl="64"/><service name="domain" product="ISC BIND" version="9.4.2" method="probed" conf="10"><cpe>cpe:/a:isc:bind:9.4.2</cpe></service></port>
+<port protocol="udp" portid="69"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="tftp" method="table" conf="3"/></port>
+<port protocol="udp" portid="111"><state state="open" reason="udp-response" reason_ttl="64"/><service name="rpcbind" method="probed" conf="10"/></port>
+<port protocol="udp" portid="123"><state state="closed" reason="port-unreach" reason_ttl="64"/><service name="ntp" method="table" conf="3"/></port>
+<port protocol="udp" portid="137"><state state="open" reason="udp-response" reason_ttl="64"/><service name="netbios-ns" product="Microsoft Windows netbios-ns" extrainfo="workgroup: WORKGROUP" hostname="METASPLOITABLE" ostype="Windows" method="probed" conf="10"><cpe>cpe:/o:microsoft:windows</cpe></service></port>
+<port protocol="udp" portid="138"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="netbios-dgm" method="table" conf="3"/></port>
+<port protocol="udp" portid="161"><state state="closed" reason="port-unreach" reason_ttl="64"/><service name="snmp" method="table" conf="3"/></port>
+<port protocol="udp" portid="500"><state state="closed" reason="port-unreach" reason_ttl="64"/><service name="isakmp" method="table" conf="3"/></port>
+<port protocol="udp" portid="514"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="syslog" method="table" conf="3"/></port>
+<port protocol="udp" portid="520"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="route" method="table" conf="3"/></port>
+<port protocol="udp" portid="631"><state state="closed" reason="port-unreach" reason_ttl="64"/><service name="ipp" method="table" conf="3"/></port>
+<port protocol="udp" portid="1434"><state state="closed" reason="port-unreach" reason_ttl="64"/><service name="ms-sql-m" method="table" conf="3"/></port>
+<port protocol="udp" portid="1900"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="upnp" method="table" conf="3"/></port>
+<port protocol="udp" portid="2049"><state state="open" reason="udp-response" reason_ttl="64"/><service name="rpcbind" method="probed" conf="10"/></port>
+<port protocol="udp" portid="5353"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="zeroconf" method="table" conf="3"/></port>
+</ports>
+<times srtt="1499" rttvar="2262" to="100000"/>
+</host>
+<runstats><finished time="1798029609" timestr="Wed Dec 23 14:40:09 2026" summary="Nmap done at Wed Dec 23 14:40:09 2026; 1 IP address (1 host up) scanned in 27.18 seconds" elapsed="27.18" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,24 @@
+
+; <<>> DiG 9.20.23-1-Debian <<>> @192.168.173.129 version.bind TXT CH +time=2 +tries=1 +norecurse
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 22177
+;; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; QUESTION SECTION:
+;version.bind.			CH	TXT
+
+;; ANSWER SECTION:
+version.bind.		0	CH	TXT	"9.4.2"
+
+;; AUTHORITY SECTION:
+version.bind.		0	CH	NS	version.bind.
+
+;; Query time: 0 msec
+;; SERVER: 192.168.173.129#53(192.168.173.129) (UDP)
+;; WHEN: Wed Dec 23 14:40:33 EET 2026
+;; MSG SIZE  rcvd: 73
+

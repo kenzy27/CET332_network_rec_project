@@ -1,0 +1,26 @@
+# Nmap 7.99 scan initiated Wed Dec 23 14:39:42 2026 as: /usr/lib/nmap/nmap -n -e eth0 --reason -sU -sV --version-light -p 53,69,111,123,137,138,161,500,514,520,631,1434,1900,2049,5353 -T3 --max-rate 30 --max-retries 1 --host-timeout 8m -oA results/20261223T123639Z/04_udp_selected 192.168.173.129
+Warning: 192.168.173.129 giving up on port because retransmission cap hit (1).
+Nmap scan report for 192.168.173.129
+Host is up, received arp-response (0.0015s latency).
+
+PORT     STATE         SERVICE     REASON              VERSION
+53/udp   open          domain      udp-response ttl 64 ISC BIND 9.4.2
+69/udp   open|filtered tftp        no-response
+111/udp  open          rpcbind     udp-response ttl 64
+123/udp  closed        ntp         port-unreach ttl 64
+137/udp  open          netbios-ns  udp-response ttl 64 Microsoft Windows netbios-ns (workgroup: WORKGROUP)
+138/udp  open|filtered netbios-dgm no-response
+161/udp  closed        snmp        port-unreach ttl 64
+500/udp  closed        isakmp      port-unreach ttl 64
+514/udp  open|filtered syslog      no-response
+520/udp  open|filtered route       no-response
+631/udp  closed        ipp         port-unreach ttl 64
+1434/udp closed        ms-sql-m    port-unreach ttl 64
+1900/udp open|filtered upnp        no-response
+2049/udp open          rpcbind     udp-response ttl 64
+5353/udp open|filtered zeroconf    no-response
+MAC Address: REDACTED-MAC (VMware)
+Service Info: Host: METASPLOITABLE; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec 23 14:40:09 2026 -- 1 IP address (1 host up) scanned in 27.18 seconds

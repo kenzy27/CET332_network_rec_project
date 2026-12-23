@@ -1,0 +1,10 @@
+{
+  "lab_cidr": "192.168.173.0/24",
+  "interface": "eth0",
+  "target_ip": "192.168.173.129",
+  "target_mac": "REDACTED-MAC",
+  "isolation_verified": true,
+  "authorized_target": "User-owned Metasploitable2-Linux VM only",
+  "excluded": "Windows host, physical LAN, Internet and all other VMs",
+  "method": "Host discovery, TCP/UDP inventory, bounded service and banner detection; no exploitation"
+}

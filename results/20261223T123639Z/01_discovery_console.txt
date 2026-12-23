@@ -1,0 +1,5 @@
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-23 14:36 +0200
+Nmap scan report for 192.168.173.129
+Host is up, received arp-response (0.00050s latency).
+MAC Address: REDACTED-MAC (VMware)
+Nmap done: 2 IP addresses (1 host up) scanned in 1.35 seconds

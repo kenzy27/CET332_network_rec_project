@@ -1,0 +1,5 @@
+# Nmap 7.99 scan initiated Wed Dec 23 14:36:56 2026 as: /usr/lib/nmap/nmap -n -e eth0 --reason -sn -PR -oA results/20261223T123639Z/01_discovery 192.168.173.128 192.168.173.129
+Nmap scan report for 192.168.173.129
+Host is up, received arp-response (0.00050s latency).
+MAC Address: REDACTED-MAC (VMware)
+# Nmap done at Wed Dec 23 14:36:57 2026 -- 2 IP addresses (1 host up) scanned in 1.35 seconds

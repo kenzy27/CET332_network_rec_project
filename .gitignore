@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/config/scope.json
+/runs/
+/review/
+/rebuilt-report/
+*.log
+*.vmx
+*.vmdk
+*.vmem
+*.vmss
+*.vmsn
+.DS_Store
+Thumbs.db

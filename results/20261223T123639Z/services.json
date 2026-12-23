@@ -1,0 +1,853 @@
+{
+  "services": [
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 21,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "ftp",
+      "product": "vsftpd",
+      "version": "2.3.4",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "220 (vsFTPd 2.3.4)\r\n",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review file sharing, database or development service exposure; bind to required interfaces and allowlist intended clients."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 22,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "ssh",
+      "product": "OpenSSH",
+      "version": "4.7p1 Debian 8ubuntu1",
+      "extra": "protocol 2.0",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "SSH-2.0-OpenSSH_4.7p1 Debian-8ubuntu1\n",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 23,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "telnet",
+      "product": "Linux telnetd",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review remote access or command services; remove unnecessary listeners and restrict administration to trusted hosts."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 25,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "smtp",
+      "product": "Postfix smtpd",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Collection unavailable: TimeoutError: timed out",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 53,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "domain",
+      "product": "ISC BIND",
+      "version": "9.4.2",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 80,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "http",
+      "product": "Apache httpd",
+      "version": "2.2.8",
+      "extra": "(Ubuntu) DAV/2",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "HTTP/1.1 200 OK\r\nDate: Mon, 21 Dec 2026 16:48:56 GMT\r\nServer: Apache/2.2.8 (Ubuntu) DAV/2\r\nX-Powered-By: PHP/5.2.4-2ubuntu5.10\r\nConnection: close\r\nContent-Type: text/html\r\n\r\n",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Inventory applications and admin pages; remove unused applications, maintain supported versions, and restrict administration."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 111,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "rpcbind",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review file sharing, database or development service exposure; bind to required interfaces and allowlist intended clients."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 139,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "netbios-ssn",
+      "product": "Samba smbd",
+      "version": "3.X - 4.X",
+      "extra": "workgroup: WORKGROUP",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review file sharing, database or development service exposure; bind to required interfaces and allowlist intended clients."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 445,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "netbios-ssn",
+      "product": "Samba smbd",
+      "version": "3.X - 4.X",
+      "extra": "workgroup: WORKGROUP",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review file sharing, database or development service exposure; bind to required interfaces and allowlist intended clients."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 512,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "exec",
+      "product": "netkit-rsh rexecd",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review remote access or command services; remove unnecessary listeners and restrict administration to trusted hosts."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 513,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "login",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "table",
+      "confidence": "3",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review remote access or command services; remove unnecessary listeners and restrict administration to trusted hosts."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 514,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "shell",
+      "product": "Netkit rshd",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review remote access or command services; remove unnecessary listeners and restrict administration to trusted hosts."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 1099,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "java-rmi",
+      "product": "GNU Classpath grmiregistry",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 1524,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "bindshell",
+      "product": "Metasploitable root shell",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review remote access or command services; remove unnecessary listeners and restrict administration to trusted hosts."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 2049,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "rpcbind",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review file sharing, database or development service exposure; bind to required interfaces and allowlist intended clients."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 2121,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "ftp",
+      "product": "ProFTPD",
+      "version": "1.3.1",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Collection unavailable: TimeoutError: timed out",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 3306,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "mysql",
+      "product": "MySQL",
+      "version": "5.0.51a-3ubuntu5",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review file sharing, database or development service exposure; bind to required interfaces and allowlist intended clients."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 3632,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "distccd",
+      "product": "distccd",
+      "version": "v1",
+      "extra": "(GNU) 4.2.4 (Ubuntu 4.2.4-1ubuntu4)",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review file sharing, database or development service exposure; bind to required interfaces and allowlist intended clients."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 5432,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "postgresql",
+      "product": "PostgreSQL DB",
+      "version": "8.3.0 - 8.3.7",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review file sharing, database or development service exposure; bind to required interfaces and allowlist intended clients."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 5900,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "vnc",
+      "product": "VNC",
+      "version": "",
+      "extra": "protocol 3.3",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review remote access or command services; remove unnecessary listeners and restrict administration to trusted hosts."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 6000,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "X11",
+      "product": "",
+      "version": "",
+      "extra": "access denied",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review remote access or command services; remove unnecessary listeners and restrict administration to trusted hosts."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 6667,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "irc",
+      "product": "UnrealIRCd",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review remote access or command services; remove unnecessary listeners and restrict administration to trusted hosts."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 6697,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "irc",
+      "product": "UnrealIRCd",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review remote access or command services; remove unnecessary listeners and restrict administration to trusted hosts."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 8009,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "ajp13",
+      "product": "Apache Jserv",
+      "version": "",
+      "extra": "Protocol v1.3",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 8180,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "",
+      "confidence": "",
+      "banner": "HTTP/1.1 200 OK\r\nServer: Apache-Coyote/1.1\r\nContent-Type: text/html;charset=ISO-8859-1\r\nDate: Mon, 21 Dec 2026 16:48:59 GMT\r\nConnection: close\r\n\r\n",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Inventory applications and admin pages; remove unused applications, maintain supported versions, and restrict administration."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 8787,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "drb",
+      "product": "Ruby DRb RMI",
+      "version": "",
+      "extra": "Ruby 1.8; path /usr/lib/ruby/1.8/drb",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 35014,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "",
+      "confidence": "",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 42907,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "",
+      "confidence": "",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 53839,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "",
+      "confidence": "",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "tcp",
+      "port": 54873,
+      "state": "open",
+      "reason": "syn-ack",
+      "service": "",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "",
+      "confidence": "",
+      "banner": "Not collected: outside the bounded banner allowlist",
+      "evidence": [
+        "results/20261223T123639Z/02_tcp_all.xml",
+        "results/20261223T123639Z/03_tcp_versions.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "udp",
+      "port": 53,
+      "state": "open",
+      "reason": "udp-response",
+      "service": "domain",
+      "product": "ISC BIND",
+      "version": "9.4.2",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "",
+      "evidence": [
+        "results/20261223T123639Z/04_udp_selected.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "udp",
+      "port": 69,
+      "state": "open|filtered",
+      "reason": "no-response",
+      "service": "tftp",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "table",
+      "confidence": "3",
+      "banner": "",
+      "evidence": [
+        "results/20261223T123639Z/04_udp_selected.xml"
+      ],
+      "priority": "Unconfirmed",
+      "recommendation": "Validate UDP service presence before assigning exposure priority."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "udp",
+      "port": 111,
+      "state": "open",
+      "reason": "udp-response",
+      "service": "rpcbind",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "",
+      "evidence": [
+        "results/20261223T123639Z/04_udp_selected.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review file sharing, database or development service exposure; bind to required interfaces and allowlist intended clients."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "udp",
+      "port": 137,
+      "state": "open",
+      "reason": "udp-response",
+      "service": "netbios-ns",
+      "product": "Microsoft Windows netbios-ns",
+      "version": "",
+      "extra": "workgroup: WORKGROUP",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "",
+      "evidence": [
+        "results/20261223T123639Z/04_udp_selected.xml"
+      ],
+      "priority": "Medium",
+      "recommendation": "Confirm business need, restrict network reachability, and maintain a supported service version."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "udp",
+      "port": 138,
+      "state": "open|filtered",
+      "reason": "no-response",
+      "service": "netbios-dgm",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "table",
+      "confidence": "3",
+      "banner": "",
+      "evidence": [
+        "results/20261223T123639Z/04_udp_selected.xml"
+      ],
+      "priority": "Unconfirmed",
+      "recommendation": "Validate UDP service presence before assigning exposure priority."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "udp",
+      "port": 514,
+      "state": "open|filtered",
+      "reason": "no-response",
+      "service": "syslog",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "table",
+      "confidence": "3",
+      "banner": "",
+      "evidence": [
+        "results/20261223T123639Z/04_udp_selected.xml"
+      ],
+      "priority": "Unconfirmed",
+      "recommendation": "Validate UDP service presence before assigning exposure priority."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "udp",
+      "port": 520,
+      "state": "open|filtered",
+      "reason": "no-response",
+      "service": "route",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "table",
+      "confidence": "3",
+      "banner": "",
+      "evidence": [
+        "results/20261223T123639Z/04_udp_selected.xml"
+      ],
+      "priority": "Unconfirmed",
+      "recommendation": "Validate UDP service presence before assigning exposure priority."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "udp",
+      "port": 1900,
+      "state": "open|filtered",
+      "reason": "no-response",
+      "service": "upnp",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "table",
+      "confidence": "3",
+      "banner": "",
+      "evidence": [
+        "results/20261223T123639Z/04_udp_selected.xml"
+      ],
+      "priority": "Unconfirmed",
+      "recommendation": "Validate UDP service presence before assigning exposure priority."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "udp",
+      "port": 2049,
+      "state": "open",
+      "reason": "udp-response",
+      "service": "rpcbind",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "probed",
+      "confidence": "10",
+      "banner": "",
+      "evidence": [
+        "results/20261223T123639Z/04_udp_selected.xml"
+      ],
+      "priority": "High",
+      "recommendation": "Review file sharing, database or development service exposure; bind to required interfaces and allowlist intended clients."
+    },
+    {
+      "ip": "192.168.173.129",
+      "protocol": "udp",
+      "port": 5353,
+      "state": "open|filtered",
+      "reason": "no-response",
+      "service": "zeroconf",
+      "product": "",
+      "version": "",
+      "extra": "",
+      "method": "table",
+      "confidence": "3",
+      "banner": "",
+      "evidence": [
+        "results/20261223T123639Z/04_udp_selected.xml"
+      ],
+      "priority": "Unconfirmed",
+      "recommendation": "Validate UDP service presence before assigning exposure priority."
+    }
+  ],
+  "scans": [
+    {
+      "file": "results/20261223T123639Z/02_tcp_all.xml",
+      "command": "/usr/lib/nmap/nmap -n -e eth0 --reason -sS -p- -T3 --max-rate 500 --max-retries 2 --host-timeout 20m -oA results/20261223T123639Z/02_tcp_all 192.168.173.129",
+      "coverage": [
+        {
+          "type": "syn",
+          "protocol": "tcp",
+          "numservices": "65535",
+          "services": "1-65535"
+        }
+      ],
+      "finished": {
+        "time": "1798029549",
+        "timestr": "Wed Dec 23 14:39:09 2026",
+        "summary": "Nmap done at Wed Dec 23 14:39:09 2026; 1 IP address (1 host up) scanned in 131.31 seconds",
+        "elapsed": "131.31",
+        "exit": "success"
+      }
+    },
+    {
+      "file": "results/20261223T123639Z/03_tcp_versions.xml",
+      "command": "/usr/lib/nmap/nmap -n -e eth0 --reason -sV --version-light -p 21,22,23,25,53,80,111,139,445,512,513,514,1099,1524,2049,2121,3306,3632,5432,5900,6000,6667,6697,8009,8180,8787,35014,42907,53839,54873 -T3 --host-timeout 10m -oA results/20261223T123639Z/03_tcp_versions 192.168.173.129",
+      "coverage": [
+        {
+          "type": "syn",
+          "protocol": "tcp",
+          "numservices": "30",
+          "services": "21-23,25,53,80,111,139,445,512-514,1099,1524,2049,2121,3306,3632,5432,5900,6000,6667,6697,8009,8180,8787,35014,42907,53839,54873"
+        }
+      ],
+      "finished": {
+        "time": "1798029582",
+        "timestr": "Wed Dec 23 14:39:42 2026",
+        "summary": "Nmap done at Wed Dec 23 14:39:42 2026; 1 IP address (1 host up) scanned in 32.86 seconds",
+        "elapsed": "32.86",
+        "exit": "success"
+      }
+    },
+    {
+      "file": "results/20261223T123639Z/04_udp_selected.xml",
+      "command": "/usr/lib/nmap/nmap -n -e eth0 --reason -sU -sV --version-light -p 53,69,111,123,137,138,161,500,514,520,631,1434,1900,2049,5353 -T3 --max-rate 30 --max-retries 1 --host-timeout 8m -oA results/20261223T123639Z/04_udp_selected 192.168.173.129",
+      "coverage": [
+        {
+          "type": "udp",
+          "protocol": "udp",
+          "numservices": "15",
+          "services": "53,69,111,123,137-138,161,500,514,520,631,1434,1900,2049,5353"
+        }
+      ],
+      "finished": {
+        "time": "1798029609",
+        "timestr": "Wed Dec 23 14:40:09 2026",
+        "summary": "Nmap done at Wed Dec 23 14:40:09 2026; 1 IP address (1 host up) scanned in 27.18 seconds",
+        "elapsed": "27.18",
+        "exit": "success"
+      }
+    }
+  ]
+}
